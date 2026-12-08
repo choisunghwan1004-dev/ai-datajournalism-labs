@@ -41,3 +41,7 @@ Whisper는 ffmpeg도 필요해요: `winget install ffmpeg` (설치 후 VS Code �
 
 ## 올리지 않을 것 (.gitignore에 들어 있음)
 크롤링한 원문(.csv, .jsonl), 빅카인즈 엑셀, 녹음·녹취록, 학습한 모델(.gguf, lead_model*/, outputs/), 모델 답·비교표(results/, *_report.html), API 키(.env)
+
+## 별도 과제 소스
+
+[한·일 비교 웹 V2.5 검토 소스](https://github.com/choisunghwan1004-dev/ai-datajournalism-labs/tree/p2-v25-reviewed-source/P2_KoreaJapan_Web_V2.5)는 별도 브랜치에 있습니다. 이 링크는 소스 보관 위치이며, 실데이터 DB는 포함하지 않습니다.
